@@ -1,1 +1,138 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MarkerMap · Sort your markers by color</title><link rel="stylesheet" href="./style.css"><nav><a href="./">MarkerMap</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a href="#ru">Русский</a></nav><main><section id="en" lang="en"><h1>Sort your markers by color</h1><p>Take a photo of your case. See how the colors fit together, then swap one pair at a time.</p><img src="markers.jpg" alt="Marker caps photographed from above"><p><a href="support/">How to photograph your markers →</a></p></section><section id="ru" lang="ru"><h1>Расставьте маркеры по цвету</h1><p>Сфотографируйте коробку, посмотрите на будущий градиент и меняйте маркеры местами по одной паре.</p><a href="support/#ru">Как снять коробку →</a> · <a href="privacy/#ru">Конфиденциальность</a></section></main><footer>Egor Merkushev <a href="mailto:egor.merkushev@yandex.ru">egor.merkushev@yandex.ru</a></footer></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarkerMap · Sort your markers by color</title>
+  <meta name="description" content="Turn a photo of your marker case into a color gradient. Follow the swaps on iPhone, iPad or Mac.">
+  <meta name="theme-color" content="#fffcf6">
+  <link rel="icon" href="./media/icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./site.js"></script>
+</head>
+<body data-title-ru="MarkerMap · Разложите маркеры по цветам">
+  <span id="ru" hidden></span><span id="en" hidden></span>
+  <header class="wrap mast">
+    <a class="brand" href="./index.html"><img src="./media/icon.png" width="46" height="46" alt="">MarkerMap</a>
+    <nav id="links">
+      <a href="#how"><span lang="en">How it works</span><span lang="ru">Как это работает</span></a>
+      <a href="./support/index.html"><span lang="en">Support</span><span lang="ru">Поддержка</span></a>
+      <a href="./privacy/index.html"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a>
+    </nav>
+    <div class="languages">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/>
+      </svg>
+      <a href="#en" hreflang="en" aria-label="English">EN</a><span>/</span><a href="#ru" hreflang="ru" aria-label="Русский">RU</a>
+    </div>
+    <button class="menu" aria-controls="links" aria-expanded="false">
+      <span class="sr" lang="en">Menu</span><span class="sr" lang="ru">Меню</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 8h18"/><path d="M3 16h18"/>
+      </svg>
+    </button>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">
+          <span lang="en"><span class="wide">Sort your<br>markers</span><span class="small">Sort markers</span><br>by <span class="ink">color.</span></span>
+          <span lang="ru"><span class="wide">Разложите<br>маркеры</span><span class="small">Маркеры</span><br>по <span class="ink">цветам.</span></span>
+        </h1>
+        <p lang="en">Take a photo of your markers. MarkerMap creates a smooth gradient and shows you which pairs to swap, step by step.</p>
+        <p lang="ru">Снимите коробку сверху. MarkerMap соберёт градиент и покажет, какие маркеры поменять местами.</p>
+      </div>
+      <figure class="example">
+        <div class="tray">
+          <div class="art">
+            <img src="media/ordered.webp" width="1800" height="1584" alt="" fetchpriority="high">
+            <img class="mixed" src="media/mixed.webp" width="1800" height="1584" alt="" fetchpriority="low">
+          </div>
+          <svg class="doodles" viewBox="0 0 800 704" fill="none" aria-hidden="true">
+            <g stroke-linecap="round" stroke-width="9">
+              <path stroke="#ff486e" d="M252 41l-27-15M273 21l-9-17M301 18l7-14"/>
+              <path stroke="#6b55ec" d="M652 128l24-22M663 150l36-5M665 172l19 8"/>
+            </g>
+            <path fill="#ffb712" d="M106 123q8 37 38 40-31 6-38 40-7-34-38-40 31-4 38-40Z"/>
+            <path fill="#ffb712" d="M142 102q4 16 17 18-14 3-17 18-3-15-17-18 14-3 17-18Z"/>
+            <path fill="#9f73ff" d="M733 527q5 29 30 33-24 4-30 34-5-29-30-34 25-4 30-33Z"/>
+          </svg>
+        </div>
+        <figcaption>
+          <span class="sr" lang="en">The same 54 markers in two arrangements</span>
+          <span class="sr" lang="ru">Две раскладки одних и тех же 54 маркеров</span>
+          <div class="modes">
+            <button data-view="mixed" aria-pressed="false">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h2q3 0 5 3m4 6q2 3 5 3h2m-3-3 3 3-3 3M3 18h2c6 0 8-12 14-12h2m-3-3 3 3-3 3"/>
+              </svg>
+              <span lang="en">Shuffled</span><span lang="ru">Вразброс</span>
+            </button>
+            <button data-view="ordered" aria-pressed="true">
+              <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+                <rect fill="#ff466e" x="1" y="3" width="4.8" height="18" rx="2.4"/><rect fill="#ffb314" x="6.8" y="3" width="4.8" height="18" rx="2.4"/>
+                <rect fill="#11c590" x="12.6" y="3" width="4.8" height="18" rx="2.4"/><rect fill="#7661ff" x="18.4" y="3" width="4.8" height="18" rx="2.4"/>
+              </svg>
+              <span lang="en">Sorted</span><span lang="ru">По цвету</span>
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+      <div class="actions">
+        <a class="cta" href="media/demo-en.mp4" id="play">
+          <svg viewBox="0 0 20 20" fill="currentColor" width="19" height="19" aria-hidden="true"><path d="M3 3.5Q3 .5 5.7 2l11.4 6.5q2.6 1.5 0 3L5.7 18Q3 19.5 3 16.5Z"/></svg>
+          <span lang="en">Watch demo</span><span lang="ru">Смотреть демо</span>
+          <span class="duration">0:18</span>
+        </a>
+        <span class="platforms">iPhone, iPad <span lang="en">&amp; Mac</span><span lang="ru">и Mac</span></span>
+      </div>
+    </section>
+
+    <section class="tour" id="how" aria-labelledby="guide">
+      <div class="wrap walk">
+        <h2 id="guide"><span lang="en">How it works</span><span lang="ru">Как это работает</span></h2>
+        <div class="steps">
+          <button data-screen="Photo" aria-pressed="true">
+            <span class="number">1</span>
+            <span lang="en"><strong>Photograph your case</strong>Fit all four corners in the frame. Check the grid and mark any empty slots.</span>
+            <span lang="ru"><strong>Снимите коробку сверху</strong>В кадр должны попасть все четыре угла. Проверьте сетку и отметьте пустые ячейки.</span>
+          </button>
+          <button data-screen="Gradient" aria-pressed="false">
+            <span class="number">2</span>
+            <span lang="en"><strong>Preview the gradient</strong>See your colors grouped by shade. Tap any marker to find its new spot.</span>
+            <span lang="ru"><strong>Посмотрите на градиент</strong>MarkerMap сгруппирует похожие оттенки. Нажмите на маркер, чтобы увидеть его новое место.</span>
+          </button>
+          <button data-screen="Swap" aria-pressed="false">
+            <span class="number">3</span>
+            <span lang="en"><strong>Swap one pair at a time</strong>Switch the two highlighted markers and tap Done. Pick up where you left off whenever you like.</span>
+            <span lang="ru"><strong>Меняйте маркеры парами</strong>Поменяйте местами два подсвеченных маркера и нажмите «Готово». Можно сделать перерыв и продолжить позже.</span>
+          </button>
+          <a class="more" href="support/index.html"><span lang="en">Tips for a clear photo</span><span lang="ru">Советы по съёмке</span> <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="scene">
+          <svg viewBox="0 0 500 600" class="sketch" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" aria-hidden="true">
+            <path d="M54 254C-53 433 434 159 466 260c43 131-498 250-412 83 51-116 411-181 408-95"/>
+            <path d="M367 75l12-34m9 53 35-26m-25 50 38-10"/>
+          </svg>
+          <div class="phone"><img id="screen" src="media/Photo-en.webp" alt="" width="720" height="1564" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog aria-labelledby="demo-title">
+    <span id="demo-title" class="sr"><span lang="en">MarkerMap demo</span><span lang="ru">Демонстрация MarkerMap</span></span>
+    <form method="dialog"><button autofocus><span class="sr" lang="en">Close</span><span class="sr" lang="ru">Закрыть</span>
+      <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg>
+    </button></form>
+    <video playsinline controls muted preload="none" aria-describedby="guide"></video>
+  </dialog>
+  <footer class="wrap foot">
+    <a class="brand" href="./index.html"><img src="./media/icon.png" width="34" height="34" alt="">MarkerMap</a>
+    <span>© Egor Merkushev</span>
+    <a href="./support/index.html"><span lang="en">Support</span><span lang="ru">Поддержка</span></a>
+    <a href="./privacy/index.html"><span lang="en">Privacy policy</span><span lang="ru">Конфиденциальность</span></a>
+    <a href="mailto:egor.merkushev@yandex.ru">egor.merkushev@yandex.ru</a>
+  </footer>
+</body>
+</html>
