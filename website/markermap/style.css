@@ -108,6 +108,11 @@ h1 { font-size: clamp(58px,7.45vw,105px); line-height: .98; letter-spacing: -.03
 .cta:hover { transform: translateY(-3px); background: #3a2a50 }
 .cta:active { transform: translateY(0) }
 .duration { font-size: .83em; color: #d5d1df; font-weight: 500; border-left: 1px solid #ffffff59; padding-left: 13px; margin-left: 2px }
+.cta.beta { color: var(--text); background: #dcd4ff }
+.cta.beta:hover { background: #cbbcff }
+@media (min-width: 941px) and (max-width: 1250px) {
+  .actions .cta { font-size: 15px; padding-inline: 13px; gap: 6px }
+}
 .actions #play { background: transparent; color: var(--text); padding-inline: 4px }
 #play .duration { color: #635e68; border-color: #635e6859 }
 .platforms { color: #635e68; font-size: 15px; letter-spacing: -.02em; font-weight: 500 }
